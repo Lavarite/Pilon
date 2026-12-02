@@ -7,7 +7,7 @@ Enable the add-ons you need or build your own.
 
 ## Trailer
 
-https://github.com/user-attachments/assets/827b071c-0b3a-4cbf-9d68-6c40344704d6
+https://github.com/user-attachments/assets/def48f67-9968-44c5-9fea-46669ba59554
 
 ## Install
 
