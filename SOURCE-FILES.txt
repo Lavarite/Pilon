@@ -18,7 +18,6 @@
 AGENTS.md
 CONTRIBUTING.md
 COPYING
-LICENSE
 README.md
 addons/assistant/assets/licenses/LLAMA_CPP_LICENSE.txt
 addons/assistant/assets/licenses/WHISPER_CPP_LICENSE.txt

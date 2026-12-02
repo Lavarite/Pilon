@@ -21,7 +21,7 @@ from environment import development_root, installation_root, load_environment
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_MANIFEST = "SOURCE-FILES.txt"
-SOURCE_PATHS = ("README.md", "CONTRIBUTING.md", "LICENSE", "COPYING", "AGENTS.md", ".gitignore", ".gitattributes", ".github", ".env.example", "docs", "src", "addons", "examples")
+SOURCE_PATHS = ("README.md", "CONTRIBUTING.md", "COPYING", "AGENTS.md", ".gitignore", ".gitattributes", ".github", ".env.example", "docs", "src", "addons", "examples")
 ADDONS = ("files", "ssh", "assistant", "notes", "calendar", "devices")
 ANDROID_NOTICE_COMPONENTS = (
     "agent-runtime", "breeze", "media", "ocr", "office", "pdfium",

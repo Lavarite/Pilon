@@ -34,7 +34,7 @@ Start from [Counter](examples/counter/readme.md) or
 [Checklist](examples/checklist/readme.md). Import and enable the resulting
 `.piext` in **Settings → Add-ons**.
 
-[Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/Lavarite/Pilon/issues) · [GPL-3.0-only](LICENSE)
+[Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/Lavarite/Pilon/issues) · [GPL-3.0-only](COPYING)
 
 ## Acknowledgements
 
